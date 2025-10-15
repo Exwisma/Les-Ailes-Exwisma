@@ -1,0 +1,64 @@
+
+[
+    {
+      "img" : "/PhotosZakazov/Zakaz1.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+   {
+      "img" : "/PhotosZakazov/Zakaz2.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz3.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz4.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz5.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz6.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz7.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz8.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz9.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz10.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz11.png",
+      "name": "Иван",
+      "price": "79 000"
+    },
+    {
+      "img" : "/PhotosZakazov/Zakaz12.png",
+      "name": "Иван",
+      "price": "79 000"
+    }
+  ]
+

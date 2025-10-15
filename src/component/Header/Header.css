@@ -1,0 +1,42 @@
+header {
+    border-bottom: 1px solid #666;
+    padding-bottom: 18px;
+    margin-bottom: 63px;
+}
+.divHeader{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.divLogoLesAiles{
+    display: flex;
+    gap: 6px;
+    
+}
+.divLogoLesAiles button{
+    width: 256px;
+    height: 36px;
+    background-color: #FC004A;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav ul{
+    display: flex;
+    gap: 15px;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15.13px;
+}
